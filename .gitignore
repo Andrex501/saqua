@@ -1,0 +1,3 @@
+# Credenciales y variables de entorno sensibles de SAQUA
+.env
+config.local.json
